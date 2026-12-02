@@ -521,6 +521,15 @@
         "element": "Ice",
         "beta": false
     },
+    "1601": {
+        "id": "1601",
+        "name": "Sunbringer",
+        "full_name": "Eldreda Sunbringer",
+        "icon_url": "https://static.dotgg.gg/zenless/characters/sunbringer.webp",
+        "faction": "Roscaelifer",
+        "element": "Fire",
+        "beta": false
+    },
     "1611": {
         "id": "1611",
         "name": "Claret",
@@ -555,6 +564,24 @@
         "icon_url": "https://static.dotgg.gg/zenless/characters/phoenix.webp",
         "faction": "Krampus Compliance Authority",
         "element": "Fire",
+        "beta": false
+    },
+    "1651": {
+        "id": "1651",
+        "name": "Kafka",
+        "full_name": "Kafka",
+        "icon_url": "https://static.dotgg.gg/zenless/characters/kafka.webp",
+        "faction": "Unknown Realm",
+        "element": "Electric",
+        "beta": false
+    },
+    "1661": {
+        "id": "1661",
+        "name": "Robin",
+        "full_name": "Robin",
+        "icon_url": "https://static.dotgg.gg/zenless/characters/robin.webp",
+        "faction": "Unknown Realm",
+        "element": "Ether",
         "beta": false
     }
 }
